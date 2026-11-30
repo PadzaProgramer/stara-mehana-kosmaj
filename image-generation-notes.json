@@ -1,0 +1,574 @@
+{
+  "purpose": "Illustrative original dish images, not documentary food photos. Actual restaurant photography is listed in venue-image-sources.json.",
+  "visualDirection": "Traditional Serbian kafana, real portions, white ceramic plates, walnut tables, red checked textile, natural light. Thick golden crinkle-cut fries whenever present. No third-party watermarks or branding.",
+  "assets": [
+    {
+      "id": 57524,
+      "name": "Pastrmka 300g",
+      "output": "public/menu/57524.webp",
+      "menuDescription": "kupus salata, pomfrit, lepinja",
+      "subject": "Whole 300g golden pan-fried grilled trout, intact head and tail, crispy scored skin; side of fine shredded white cabbage salad, fries and round pale Serbian lepinja.",
+      "reference": null
+    },
+    {
+      "id": 57523,
+      "name": "Oslić 250g",
+      "output": "public/menu/57523.webp",
+      "menuDescription": "Oslić, kupis salata i lepinja",
+      "subject": "Two or three golden flour-dusted fried hake pieces totaling 250g, with finely shredded fresh white cabbage salad and round Serbian lepinja. NO fries, since not included.",
+      "reference": null
+    },
+    {
+      "id": 3152,
+      "name": "Bečka šnicla",
+      "output": "public/menu/3152.webp",
+      "menuDescription": "200 g mesa, 100 g pomfrita, 100 g kupus salate, lepinja",
+      "subject": "One large thin 200g breaded Wiener schnitzel, golden crisp rough breadcrumb crust, 100g fries, 100g shredded white cabbage salad and round Serbian lepinja.",
+      "reference": null
+    },
+    {
+      "id": 3148,
+      "name": "Ćevapi",
+      "output": "public/menu/3148.webp",
+      "menuDescription": "200 g mesa, 100 g pomfrita, 100 g kupus salate , lepinja",
+      "subject": "Traditional Serbian ćevapi: five to seven small skinless grilled beef kebabs, dark caramelized ridges, 200g total, 100g fries, 100g finely shredded white cabbage salad and round lepinja.",
+      "reference": null
+    },
+    {
+      "id": 3156,
+      "name": "Pohovana piletina sa susamom",
+      "output": "public/menu/3156.webp",
+      "menuDescription": "200 g mesa, 100 g pomfrita, 100 g kupus salate, lepinja",
+      "subject": "200g of boneless chicken fillet breaded in toasted sesame, two golden cutlets or strips, 100g fries, 100g finely shredded white cabbage salad and round lepinja.",
+      "reference": null
+    },
+    {
+      "id": 4603,
+      "name": "Dimljeni batak",
+      "output": "public/menu/4603.webp",
+      "menuDescription": "200 g mesa, 100 g pomfrita, 100 g kupus salate, lepinja",
+      "subject": "One large boneless Serbian smoked grilled chicken thigh with dark glazed grill marks and golden brown skin, 200g meat, 100g fries, 100g finely shredded white cabbage salad and round lepinja.",
+      "reference": null
+    },
+    {
+      "id": 3151,
+      "name": "Pileće belo meso",
+      "output": "public/menu/3151.webp",
+      "menuDescription": "200 g mesa, 100 g pomfrita, 100 g kupus salate, lepinja",
+      "subject": "Two grilled white chicken breast fillets totaling 200g, realistic caramelized grill marks, 100g fries, 100g shredded fresh cabbage salad and round lepinja.",
+      "reference": null
+    },
+    {
+      "id": 46168,
+      "name": "Punjene pečurke",
+      "output": "public/menu/46168.webp",
+      "menuDescription": "",
+      "subject": "Photo of Punjene pečurke, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786105196-Gemini_Generated_Image_jl0rcijl0rcijl0r.webp"
+    },
+    {
+      "id": 46169,
+      "name": "Pečurke u kajmak sosu",
+      "output": "public/menu/46169.webp",
+      "menuDescription": "",
+      "subject": "Photo of Pečurke u kajmak sosu, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1764778637-pecurke-kajmak-sos-mehana.webp"
+    },
+    {
+      "id": 46167,
+      "name": "Pečurke na žaru",
+      "output": "public/menu/46167.webp",
+      "menuDescription": "",
+      "subject": "Photo of Pečurke na žaru, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1764778548-pecurke-zar-mehana.webp"
+    },
+    {
+      "id": 50809,
+      "name": "Mozarella sticks",
+      "output": "public/menu/50809.webp",
+      "menuDescription": "",
+      "subject": "Photo of Mozarella sticks, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1761590927-mozzarela-sticks-mehana.webp"
+    },
+    {
+      "id": 3177,
+      "name": "Pohovani kačkavalj",
+      "output": "public/menu/3177.webp",
+      "menuDescription": "150 g",
+      "subject": "Photo of Pohovani kačkavalj, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1716385763-pohovani-kackavalj-staramehana.webp"
+    },
+    {
+      "id": 67353,
+      "name": "Pečurke na vodi",
+      "output": "public/menu/67353.webp",
+      "menuDescription": "",
+      "subject": "Fresh sliced brown and white champignon mushrooms gently cooked in water, soft glossy brown mushrooms with light natural liquid, modest white plate, no oil, cheese or side dishes.",
+      "reference": null
+    },
+    {
+      "id": 3186,
+      "name": "Omlet sa šunkom",
+      "output": "public/menu/3186.webp",
+      "menuDescription": "3 jaja, šunka",
+      "subject": "Photo of Omlet sa šunkom, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786106056-Gemini_Generated_Image_mqssb7mqssb7mqss.webp"
+    },
+    {
+      "id": 62682,
+      "name": "Omlet sa šunkom, kupus salata, lepinja",
+      "output": "public/menu/62682.webp",
+      "menuDescription": "",
+      "subject": "Photo of Omlet sa šunkom, kupus salata, lepinja, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786105638-Gemini_Generated_Image_mqssb7mqssb7mqss.webp"
+    },
+    {
+      "id": 3188,
+      "name": "Omlet sa sirom",
+      "output": "public/menu/3188.webp",
+      "menuDescription": "3 jaja, sir",
+      "subject": "Photo of Omlet sa sirom, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1716386215-omlet-sir-staramehana.webp"
+    },
+    {
+      "id": 3190,
+      "name": "Omlet sa slaninom",
+      "output": "public/menu/3190.webp",
+      "menuDescription": "3 jaja, slanina",
+      "subject": "Photo of Omlet sa slaninom, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1716386024-omlet-slanina-staramehana.webp"
+    },
+    {
+      "id": 8202,
+      "name": "Prebranac - komplet",
+      "output": "public/menu/8202.webp",
+      "menuDescription": "Prebranac, kupus salata, lepinja",
+      "subject": "Photo of Prebranac - komplet, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786106468-original-1720440445-prebranac-posni-stara-mehana.webp"
+    },
+    {
+      "id": 51755,
+      "name": "Prebranac sa slaninom - komplet",
+      "output": "public/menu/51755.webp",
+      "menuDescription": "Prebranac sa slaninom, kupus salata, lepinja",
+      "subject": "Photo of Prebranac sa slaninom - komplet, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786105448-original-1720439360-prebranac-stara-mehana.webp"
+    },
+    {
+      "id": 9300,
+      "name": "Punjena paprika - komplet",
+      "output": "public/menu/9300.webp",
+      "menuDescription": "Punjena paprika, kupus salata,  lepinja",
+      "subject": "Photo of Punjena paprika - komplet, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786105423-original-1764778811-punjena-paprika-mehana.webp"
+    },
+    {
+      "id": 7772,
+      "name": "Gulaš - komplet",
+      "output": "public/menu/7772.webp",
+      "menuDescription": "Gulaš, makarone, hleb, kupus salata",
+      "subject": "Photo of Gulaš - komplet, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1716385850-gulas-komplet-staramehana.webp"
+    },
+    {
+      "id": 44486,
+      "name": "Oslić - komplet",
+      "output": "public/menu/44486.webp",
+      "menuDescription": "Oslić, kupis salata i lepinja",
+      "subject": "Serbian complete meal of golden fried hake pieces, finely shredded white cabbage salad and a small round Serbian lepinja. No fries because not included. White dinner plate.",
+      "reference": null
+    },
+    {
+      "id": 67350,
+      "name": "Posna sarma - komplet",
+      "output": "public/menu/67350.webp",
+      "menuDescription": "",
+      "subject": "A hearty complete meal serving of Serbian posna sarma, two tender cabbage leaf rolls filled with rice and vegetables in a little natural cooking sauce, simple white plate. Focus on the cabbage rolls, do not invent side dishes.",
+      "reference": null
+    },
+    {
+      "id": 67352,
+      "name": "Grašak na vodi - komplet",
+      "output": "public/menu/67352.webp",
+      "menuDescription": "",
+      "subject": "Generous home-cooked Serbian vegan green pea stew, grašak na vodi, soft green peas and carrot cubes in light watery vegetable broth, simple white bowl, no meat or unverified sides.",
+      "reference": null
+    },
+    {
+      "id": 32043,
+      "name": "Prebranac",
+      "output": "public/menu/32043.webp",
+      "menuDescription": "",
+      "subject": "Photo of Prebranac, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786106481-original-1720440445-prebranac-posni-stara-mehana.webp"
+    },
+    {
+      "id": 8099,
+      "name": "Punjena paprika",
+      "output": "public/menu/8099.webp",
+      "menuDescription": "Paprika",
+      "subject": "Photo of Punjena paprika, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1764778811-punjena-paprika-mehana.webp"
+    },
+    {
+      "id": 8201,
+      "name": "Gulaš",
+      "output": "public/menu/8201.webp",
+      "menuDescription": "",
+      "subject": "Photo of Gulaš, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1723717076-gulas-stara-mehana.webp"
+    },
+    {
+      "id": 7770,
+      "name": "Prebranac sa slaninom",
+      "output": "public/menu/7770.webp",
+      "menuDescription": "Slanina",
+      "subject": "Photo of Prebranac sa slaninom, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1720439360-prebranac-stara-mehana.webp"
+    },
+    {
+      "id": 67349,
+      "name": "Posna sarma",
+      "output": "public/menu/67349.webp",
+      "menuDescription": "",
+      "subject": "Traditional vegan Serbian posna sarma: two tender fermented cabbage leaf rolls filled with rice and vegetables, lightly glazed with warm cooking juices, on a simple white plate.",
+      "reference": null
+    },
+    {
+      "id": 67351,
+      "name": "Grašak na vodi",
+      "output": "public/menu/67351.webp",
+      "menuDescription": "",
+      "subject": "Serbian grašak na vodi, oil-free home-cooked tender green peas with carrot cubes in light watery reddish vegetable broth, on a white soup plate, no meat.",
+      "reference": null
+    },
+    {
+      "id": 9553,
+      "name": "Piletina u kikiriki sosu",
+      "output": "public/menu/9553.webp",
+      "menuDescription": "",
+      "subject": "Photo of Piletina u kikiriki sosu, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786106994-Gemini_Generated_Image_9in2kp9in2kp9in2.webp"
+    },
+    {
+      "id": 61488,
+      "name": "Specijalitet šefa kuhinje – Rolovana piletina u gorgonzola sosu",
+      "output": "public/menu/61488.webp",
+      "menuDescription": "Piletina je punjena kačkavaljem, kajmakom i suvim šljivama. Rolovana je slaninom i prelivena gorgonzola sosom. Prilog pekarski krompir.",
+      "subject": "Photo of Specijalitet šefa kuhinje – Rolovana piletina u gorgonzola sosu, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786105949-Gemini_Generated_Image_cgf81dcgf81dcgf8.webp"
+    },
+    {
+      "id": 51505,
+      "name": "Piletina u kari sosu",
+      "output": "public/menu/51505.webp",
+      "menuDescription": "",
+      "subject": "Photo of Piletina u kari sosu, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786087603-Gemini_Generated_Image_n50unsn50unsn50u.webp"
+    },
+    {
+      "id": 62655,
+      "name": "Piletina u sosu od limuna",
+      "output": "public/menu/62655.webp",
+      "menuDescription": "",
+      "subject": "Photo of Piletina u sosu od limuna, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786087567-Gemini_Generated_Image_73jerl73jerl73je.webp"
+    },
+    {
+      "id": 62654,
+      "name": "Piletina u feta sosu",
+      "output": "public/menu/62654.webp",
+      "menuDescription": "pileće meso, kremasti feta sos",
+      "subject": "Photo of Piletina u feta sosu, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786087517-Gemini_Generated_Image_sf7p1xsf7p1xsf7p.webp"
+    },
+    {
+      "id": 57445,
+      "name": "Piletina u gorgonzola sosu",
+      "output": "public/menu/57445.webp",
+      "menuDescription": "",
+      "subject": "Photo of Piletina u gorgonzola sosu, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786087419-Gemini_Generated_Image_ya4ntya4ntya4nty.webp"
+    },
+    {
+      "id": 46166,
+      "name": "Piletina u sosu od pečuraka",
+      "output": "public/menu/46166.webp",
+      "menuDescription": "",
+      "subject": "Photo of Piletina u sosu od pečuraka, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786087393-Gemini_Generated_Image_8tf3t58tf3t58tf3.webp"
+    },
+    {
+      "id": 50808,
+      "name": "Pileća karađroeđeva šnicla",
+      "output": "public/menu/50808.webp",
+      "menuDescription": "",
+      "subject": "Photo of Pileća karađroeđeva šnicla, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786087344-Gemini_Generated_Image_rv9w3krv9w3krv9w.webp"
+    },
+    {
+      "id": 62649,
+      "name": "Pileći medaljoni sa njokama u krem sosu od parmezana",
+      "output": "public/menu/62649.webp",
+      "menuDescription": "",
+      "subject": "Photo of Pileći medaljoni sa njokama u krem sosu od parmezana, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786024726-Gemini_Generated_Image_7pru4x7pru4x7pru.webp"
+    },
+    {
+      "id": 51329,
+      "name": "Piletina u aromatičnom sosu",
+      "output": "public/menu/51329.webp",
+      "menuDescription": "",
+      "subject": "Photo of Piletina u aromatičnom sosu, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1764778938-piletina-aromaticni-sos-mehana.webp"
+    },
+    {
+      "id": 46165,
+      "name": "Piletina u barbecue sosu",
+      "output": "public/menu/46165.webp",
+      "menuDescription": "",
+      "subject": "Grilled chicken breast pieces coated in glossy rich reddish-brown barbecue sauce, rustic presentation on white oval dinner plate, no unverified sides.",
+      "reference": null
+    },
+    {
+      "id": 8287,
+      "name": "Piletina u sosu 4 vrste sira",
+      "output": "public/menu/8287.webp",
+      "menuDescription": "",
+      "subject": "Pieces of tender chicken breast coated with thick creamy pale yellow four-cheese sauce, simple white oval plate, no side dishes included.",
+      "reference": null
+    },
+    {
+      "id": 3163,
+      "name": "Karađorđeva šnicla",
+      "output": "public/menu/3163.webp",
+      "menuDescription": "",
+      "subject": "One classic Serbian Karađorđeva šnicla: long tightly rolled pork schnitzel in golden crunchy breadcrumbs, cut once so interior shows creamy white kajmak filling; white plate. No side dishes presumed.",
+      "reference": null
+    },
+    {
+      "id": 10040,
+      "name": "Junetina u kari sosu",
+      "output": "public/menu/10040.webp",
+      "menuDescription": "250g",
+      "subject": "250g Serbian-style beef strips in warm golden creamy curry sauce, served in a modest white shallow bowl, no rice or other sides.",
+      "reference": null
+    },
+    {
+      "id": 8778,
+      "name": "Rolovani ražnjići",
+      "output": "public/menu/8778.webp",
+      "menuDescription": "350 g",
+      "subject": "350g Serbian rolled ražnjići, two thick grilled bacon-wrapped meat skewers, several rolls of meat, visible grill marks, resting on a white plate; no unrelated sides.",
+      "reference": null
+    },
+    {
+      "id": 3221,
+      "name": "Lepinja",
+      "output": "public/menu/3221.webp",
+      "menuDescription": "1 kom",
+      "subject": "One round Serbian bakery lepinja, flour dusted pale golden slightly uneven flatbread with characteristic soft airy interior and toasted top on small plate.",
+      "reference": null
+    },
+    {
+      "id": 3172,
+      "name": "Domaći sir",
+      "output": "public/menu/3172.webp",
+      "menuDescription": "100 g",
+      "subject": "100g of authentic Serbian homemade white semi-soft brined cheese, several rustic irregular slices and chunks on a small white ceramic dish.",
+      "reference": null
+    },
+    {
+      "id": 3174,
+      "name": "Kajmak",
+      "output": "public/menu/3174.webp",
+      "menuDescription": "100 g",
+      "subject": "100g fresh Serbian kajmak (not clotted cream dessert): rich slightly yellow-white soft creamy milk skin, two irregular scoops in a small white ceramic saucer, no other food.",
+      "reference": null
+    },
+    {
+      "id": 10141,
+      "name": "Ceasar salata",
+      "output": "public/menu/10141.webp",
+      "menuDescription": "",
+      "subject": "Photo of Ceasar salata, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1720441347-cezar-stara-mehana.webp"
+    },
+    {
+      "id": 51297,
+      "name": "Chicken nuggets",
+      "output": "public/menu/51297.webp",
+      "menuDescription": "",
+      "subject": "Photo of Chicken nuggets, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1764778091-chicken-nuggets-mehana.webp"
+    },
+    {
+      "id": 7774,
+      "name": "Pomfrit",
+      "output": "public/menu/7774.webp",
+      "menuDescription": "200 g",
+      "subject": "200g portion of straight-cut 8–10mm golden-yellow potato fries, medium-short length, irregular crisp ends, no skin, no herbs or crinkle cuts, served alone in a modest white plate.",
+      "reference": null
+    },
+    {
+      "id": 3192,
+      "name": "Juneća čorba",
+      "output": "public/menu/3192.webp",
+      "menuDescription": "0,25 l",
+      "subject": "Photo of Juneća čorba, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1793185398-Gemini_Generated_Image_abxqkhabxqkhabxq.webp"
+    },
+    {
+      "id": 3170,
+      "name": "Pastrmka",
+      "output": "public/menu/3170.webp",
+      "menuDescription": "1kg",
+      "subject": "A generous 1kg serving of whole carefully grilled trout, two or three fish if needed to represent the weight, scored crisp brown skin and intact fish, on an oval white platter. No other food.",
+      "reference": null
+    },
+    {
+      "id": 3198,
+      "name": "Kupus salata",
+      "output": "public/menu/3198.webp",
+      "menuDescription": "200 g",
+      "subject": "200g finely shredded fresh white cabbage salad with light oil-vinegar dressing, no mayo, no carrots, pale green-white strands in small white ceramic bowl.",
+      "reference": null
+    },
+    {
+      "id": 3199,
+      "name": "Krastavac salata",
+      "output": "public/menu/3199.webp",
+      "menuDescription": "200 g",
+      "subject": "200g plain freshly sliced green cucumber salad, thin round slices of cucumber, lightly salted and dressed, in a small white ceramic dish.",
+      "reference": null
+    },
+    {
+      "id": 3202,
+      "name": "Paradajz salata",
+      "output": "public/menu/3202.webp",
+      "menuDescription": "200 g",
+      "subject": "200g fresh ripe red tomato salad, generous cut wedges and slices, natural juice with a little oil, small white plate.",
+      "reference": null
+    },
+    {
+      "id": 3207,
+      "name": "Srpska salata",
+      "output": "public/menu/3207.webp",
+      "menuDescription": "Paradajz, krastavac, crni luk, ljuta paprika",
+      "subject": "Traditional Serbian Srpska salad: chopped red tomatoes, green cucumber, white onion slivers, chopped fresh hot green pepper, NO cheese, white bowl.",
+      "reference": null
+    },
+    {
+      "id": 3210,
+      "name": "Šopska salata",
+      "output": "public/menu/3210.webp",
+      "menuDescription": "Paradajz, krastavac, crni luk, sir",
+      "subject": "Traditional Šopska salad, chopped fresh red tomatoes, cucumber and onion, topped generously with finely grated white Serbian brined cheese, white bowl.",
+      "reference": null
+    },
+    {
+      "id": 3211,
+      "name": "Grčka salata",
+      "output": "public/menu/3211.webp",
+      "menuDescription": "Zelena salata, paradajz, krastavac, crni luk, sir, masline, origano, maslinovo ulje",
+      "subject": "Traditional Greek salad with green lettuce, tomato chunks, cucumber slices, thin onion, white brined cheese pieces, black olives, oregano and olive oil in white ceramic bowl.",
+      "reference": null
+    },
+    {
+      "id": 3214,
+      "name": "Masline",
+      "output": "public/menu/3214.webp",
+      "menuDescription": "100 g",
+      "subject": "100g mixed green and dark olives in a small shallow white ceramic dish, natural sheen, a close natural restaurant photo.",
+      "reference": null
+    },
+    {
+      "id": 3216,
+      "name": "Sveža ljuta paprika",
+      "output": "public/menu/3216.webp",
+      "menuDescription": "1 kom.",
+      "subject": "One long fresh light green Serbian hot pepper (not bell pepper), resting on a small white saucer, naturally curved and glossy.",
+      "reference": null
+    },
+    {
+      "id": 4605,
+      "name": "Lučena ljuta paprika",
+      "output": "public/menu/4605.webp",
+      "menuDescription": "2 kom.",
+      "subject": "Two long roasted Serbian hot peppers with blistered and blackened patches, lightly drizzled with oil and finely chopped garlic, on a small ceramic plate.",
+      "reference": null
+    },
+    {
+      "id": 9292,
+      "name": "Kiselo mleko",
+      "output": "public/menu/9292.webp",
+      "menuDescription": "180 g",
+      "subject": "180g traditional Serbian kiselo mleko, thick cultured white sour milk in a small earthenware or white ceramic bowl, smooth natural surface, no garnish.",
+      "reference": null
+    },
+    {
+      "id": 9293,
+      "name": "Kečap",
+      "output": "public/menu/9293.webp",
+      "menuDescription": "50 g",
+      "subject": "50g bright deep red ketchup in a small white dipping ramekin, authentic restaurant condiment serving.",
+      "reference": null
+    },
+    {
+      "id": 9294,
+      "name": "Majonez",
+      "output": "public/menu/9294.webp",
+      "menuDescription": "50 g",
+      "subject": "50g creamy pale mayonnaise in a small white dipping ramekin, natural texture, restaurant condiment serving.",
+      "reference": null
+    },
+    {
+      "id": 9931,
+      "name": "Cheesecake",
+      "output": "public/menu/9931.webp",
+      "menuDescription": "",
+      "subject": "Photo of Cheesecake, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786105024-Gemini_Generated_Image_fdys3rfdys3rfdys.webp"
+    },
+    {
+      "id": 62657,
+      "name": "Baklava sa čokoladom",
+      "output": "public/menu/62657.webp",
+      "menuDescription": "",
+      "subject": "Photo of Baklava sa čokoladom, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786090970-Gemini_Generated_Image_4dvbg84dvbg84dvb.webp"
+    },
+    {
+      "id": 62656,
+      "name": "Baklava sa suvim šljivama i orasima",
+      "output": "public/menu/62656.webp",
+      "menuDescription": "",
+      "subject": "Photo of Baklava sa suvim šljivama i orasima, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786090924-Gemini_Generated_Image_3anqf43anqf43anq.webp"
+    },
+    {
+      "id": 62650,
+      "name": "Kapri kolač",
+      "output": "public/menu/62650.webp",
+      "menuDescription": "kremasti puding od vanile, nadev od jagode",
+      "subject": "Photo of Kapri kolač, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1786024738-Gemini_Generated_Image_d49bz5d49bz5d49b.webp"
+    },
+    {
+      "id": 46164,
+      "name": "Čokoladni tart",
+      "output": "public/menu/46164.webp",
+      "menuDescription": "",
+      "subject": "Photo of Čokoladni tart, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1764778358-coko-tart-mehana.webp"
+    },
+    {
+      "id": 8777,
+      "name": "Baklava",
+      "output": "public/menu/8777.webp",
+      "menuDescription": "1 kom.",
+      "subject": "Photo of Baklava, using the verified menu description and menu image as a reference. Match named food and stated sides; use crinkle-cut fries where appropriate.",
+      "reference": "https://trcko.rs/images/dish/505x337/original-1723716686-baklava-stara-mehana.webp"
+    }
+  ]
+}
