@@ -1,0 +1,15 @@
+{
+  "source": "bundled",
+  "note": "Zameniće ga automatsko osvežavanje sa Google profila kada se podesi GOOGLE_MAPS_API_KEY.",
+  "updated": "2026-11-30",
+  "photos": [
+    {"src": "restaurant/hall.webp", "label": "Sala za goste"},
+    {"src": "restaurant/interior.webp", "label": "Tradicionalni ambijent"},
+    {"src": "restaurant/garden.webp", "label": "Bašta u hladu"},
+    {"src": "restaurant/covered-garden.webp", "label": "Pokrivena terasa"},
+    {"src": "restaurant/food-schnitzel.webp", "label": "Ručak u Staroj Mehani"},
+    {"src": "restaurant/food-cevapi.webp", "label": "Ćevapi sa pomfritom"},
+    {"src": "restaurant/food-skewers.webp", "label": "Rolovani ražnjići"},
+    {"src": "restaurant/food-sesame.webp", "label": "Piletina u susamu"}
+  ]
+}
